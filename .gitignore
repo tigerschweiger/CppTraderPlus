@@ -1,0 +1,17 @@
+# Build
+builds
+
+# CMake
+build
+cmake
+cmake-build-*
+
+# Ctags files
+tags
+tags.idx
+
+#data
+data
+
+
+
